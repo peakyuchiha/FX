@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0C10" />
+  <meta name="description" content="FX Onyx Learning Hub — structured Forex courses for Beginner, Intermediate, and Advanced traders." />
+  <title>Learning Hub · FX Onyx</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230B0C10'/><circle cx='22' cy='10' r='6' fill='%2300E676'/></svg>" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <!-- ============== NAV ============== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="FX Onyx home">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name"><b>FX</b> <span>Onyx</span></span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a class="nav__link" href="index.html">Home</a>
+        <a class="nav__link" href="learn.html">Learn</a>
+        <a class="nav__link" href="mentorship.html">Mentorship</a>
+        <a class="nav__link" href="signals.html">Signals</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+          <svg data-icon-dark width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+          <svg data-icon-light class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+        <a class="btn btn--primary btn--sm" href="mentorship.html">Apply</a>
+        <button class="icon-btn nav__toggle" data-nav-toggle aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============== PAGE HEAD ============== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="row between" style="flex-wrap:wrap; gap:24px;">
+        <div class="reveal" style="max-width: 620px;">
+          <span class="eyebrow">Learning Hub</span>
+          <h1 class="section-title mt-16">The Onyx curriculum.</h1>
+          <p class="section-sub">
+            Ninety-plus lessons across three rigorous tiers. Track your progress,
+            unlock advanced modules, and graduate to live desk readiness.
+          </p>
+        </div>
+
+        <div class="reveal" style="display:flex; flex-direction:column; gap:14px; min-width:300px;">
+          <div class="card" style="padding:18px;">
+            <div class="row between">
+              <span class="text-mono text-mute" style="font-size:11px; letter-spacing:.14em; text-transform:uppercase;">Your progress</span>
+              <span class="chip chip--em">Active</span>
+            </div>
+            <div class="text-mono mt-8" style="font-size:24px;">42<span class="text-mute" style="font-size:14px;">/96</span></div>
+            <div class="text-mute" style="font-size:12px;">lessons completed</div>
+            <div class="progress mt-16" data-progress="44"><div class="progress__bar" style="width:0%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tier tabs -->
+      <div class="row gap-12 mt-24" style="flex-wrap:wrap; align-items:center;">
+        <div class="tier-tabs" role="tablist" aria-label="Filter courses by tier">
+          <button class="tier-tab is-active" data-tier-tab="all" role="tab" aria-selected="true">All</button>
+          <button class="tier-tab" data-tier-tab="beginner" role="tab">Beginner</button>
+          <button class="tier-tab" data-tier-tab="intermediate" role="tab">Intermediate</button>
+          <button class="tier-tab" data-tier-tab="advanced" role="tab">Advanced</button>
+        </div>
+        <span class="text-mute text-mono" style="font-size:12px;">12 modules · ~96 lessons · 28h video</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== COURSES ============== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="course-grid">
+
+        <!-- BEGINNER -->
+        <article class="card course card--interactive reveal" data-tier="beginner" data-progress="100">
+          <div class="course__head">
+            <span class="chip chip--em">Beginner</span>
+            <span class="text-mono text-mute" style="font-size:12px;">01</span>
+          </div>
+          <h3 class="course__title">Foundations of Price &amp; Markets</h3>
+          <p style="font-size:14px;">Currency mechanics, sessions, liquidity and the language of the chart.</p>
+          <div class="course__meta">
+            <span>8 lessons</span><span>·</span><span>1h 45m</span>
+          </div>
+          <div class="row between"><span class="text-mute text-mono" style="font-size:12px;">Progress</span><span class="text-mono text-em" style="font-size:12px;">100%</span></div>
+          <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+          <div class="course__foot">
+            <span class="text-mono text-mute" style="font-size:12px;">Completed</span>
+            <a class="btn btn--sm" href="#">Review</a>
+          </div>
+        </article>
+
+        <article class="card course card--interactive reveal" data-tier="beginner" data-progress="78">
+          <div class="course__head">
+            <span class="chip chip--em">Beginner</span>
+            <span class="text-mono text-mute" style="font-size:12px;">02</span>
+          </div>
+          <h3 class="course__title">Reading the Candle</h3>
+          <p style="font-size:14px;">Anatomy, context, and the subtle stories every wick is trying to tell.</p>
+          <div class="course__meta">
+            <span>10 lessons</span><span>·</span><span>2h 10m</span>
+          </div>
+          <div class="row between"><span class="text-mute text-mono" style="font-size:12px;">Progress</span><span class="text-mono" style="font-size:12px;">78%</span></div>
+          <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+          <div class="course__foot">
+            <span class="text-mono text-mute" style="font-size:12px;">Lesson 8 of 10</span>
+            <a class="btn btn--primary btn--sm" href="#">Continue</a>
+          </div>
+        </article>
+
+        <article class="card course card--interactive reveal" data-tier="beginner" data-progress="35">
+          <div class="course__head">
+            <span class="chip chip--em">Beginner</span>
+            <span class="text-mono text-mute" style="font-size:12px;">03</span>
+          </div>
+          <h3 class="course__title">Trend, Range &amp; Structure</h3>
+          <p style="font-size:14px;">Identify regime, swing points, and the rhythm of higher and lower timeframes.</p>
+          <div class="course__meta">
+            <span>9 lessons</span><span>·</span><span>1h 55m</span>
+          </div>
+          <div class="row between"><span class="text-mute text-mono" style="font-size:12px;">Progress</span><span class="text-mono" style="font-size:12px;">35%</span></div>
+          <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+          <div class="course__foot">
+            <span class="text-mono text-mute" style="font-size:12px;">Lesson 4 of 9</span>
+            <a class="btn btn--primary btn--sm" href="#">Continue</a>
+          </div>
+        </article>
+
+        <article class="card course card--interactive reveal" data-tier="beginner" data-progress="0">
+          <div class="course__head">
+            <span class="chip chip--em">Beginner</span>
+            <span class="text-mono text-mute" style="font-size:12px;">04</span>
+          </div>
+          <h3 class="course__title">Risk &amp; Position Sizing</h3>
+          <p style="font-size:14px;">The most important math you'll ever do as a trader. Calculators included.</p>
+          <div class="course__meta">
+            <span>7 lessons</span><span>·</span><span>1h 25m</span>
+          </div>
+          <div class="row between"><span class="text-mute text-mono" style="font-size:12px;">Progress</span><span class="text-mono text-mute" style="font-size:12px;">0%</span></div>
+          <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+          <div class="course__foot">
+            <span class="text-mono text-mute" style="font-size:12px;">Not started</span>
+            <a class="btn btn--sm" href="#">Start</a>
+          </div>
+        </article>
+
+        <!-- INTERMEDIATE -->
+        <article class="card course card--interactive reveal" data-tier="intermediate" data-progress="62">
+          <div class="course__head">
+            <span class="chip">Intermediate</span>
+            <span class="text-mono text-mute" style="font-size:12px;">05</span>
+          </div>
+          <h3 class="course__title">Supply &amp; Demand Zones</h3>
+          <p style="font-size:14px;">Spot institutional fingerprints. From discovery to refinement to execution.</p>
+          <div class="course__meta">
+            <span>11 lessons</span><span>·</span><span>2h 40m</span>
+          </div>
+          <div class="row between"><span class="text-mute text-mono" style="font-size:12px;">Progress</span><span class="text-mono" style="font-size:12px;">62%</span></div>
+          <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+          <div class="course__foot">
+            <span class="text-mono text-mute" style="font-size:12px;">Lesson 7 of 11</span>
+            <a class="btn btn--primary btn--sm" href="#">Continue</a>
+          </div>
+        </article>
+
+        <article class="card course card--interactive reveal" data-tier="intermediate" data-progress="48">
+          <div class="course__head">
+            <span class="chip">Intermediate</span>
+            <span class="text-mono text-mute" style="font-size:12px;">06</span>
+          </div>
+          <h3 class="course__title">Multi-Timeframe Confluence</h3>
+          <p style="font-size:14px;">Stack the deck: align HTF bias, MTF structure, and LTF execution.</p>
+          <div class="course__meta">
+            <span>9 lessons</span><span>·</span><span>2h 05m</span>
+          </div>
+          <div class="row between"><span class="text-mute text-mono" style="font-size:12px;">Progress</span><span class="text-mono" style="font-size:12px;">48%</span></div>
+          <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+          <div class="course__foot">
+            <span class="text-mono text-mute" style="font-size:12px;">Lesson 5 of 9</span>
+            <a class="btn btn--primary btn--sm" href="#">Continue</a>
+          </div>
+        </article>
+
+        <article class="card course card--interactive reveal" data-tier="intermediate" data-progress="20">
+          <div class="course__head">
+            <span class="chip">Intermediate</span>
+            <span class="text-mono text-mute" style="font-size:12px;">07</span>
+          </div>
+          <h3 class="course__title">Liquidity &amp; Smart Money Concepts</h3>
+          <p style="font-size:14px;">Where stops cluster, why they get hunted, and how to position before the move.</p>
+          <div class="course__meta">
+            <span>12 lessons</span><span>·</span><span>3h 10m</span>
+          </div>
+          <div class="row between"><span class="text-mute text-mono" style="font-size:12px;">Progress</span><span class="text-mono" style="font-size:12px;">20%</span></div>
+          <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+          <div class="course__foot">
+            <span class="text-mono text-mute" style="font-size:12px;">Lesson 3 of 12</span>
+            <a class="btn btn--primary btn--sm" href="#">Continue</a>
+          </div>
+        </article>
+
+        <article class="card course card--interactive reveal" data-tier="intermediate" data-progress="0">
+          <div class="course__head">
+            <span class="chip">Intermediate</span>
+            <span class="text-mono text-mute" style="font-size:12px;">08</span>
+          </div>
+          <h3 class="course__title">Macro &amp; News Driven Moves</h3>
+          <p style="font-size:14px;">CPI, NFP, central banks. Position sensibly around the events that move markets.</p>
+          <div class="course__meta">
+            <span>8 lessons</span><span>·</span><span>1h 50m</span>
+          </div>
+          <div class="row between"><span class="text-mute text-mono" style="font-size:12px;">Progress</span><span class="text-mono text-mute" style="font-size:12px;">Locked</span></div>
+          <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+          <div class="course__foot">
+            <span class="text-mono text-mute" style="font-size:12px;">Unlocks at 70% Tier 2</span>
+            <a class="btn btn--sm" href="#" aria-disabled="true">Locked</a>
+          </div>
+        </article>
+
+        <!-- ADVANCED -->
+        <article class="card course card--interactive reveal" data-tier="advanced" data-progress="12">
+          <div class="course__head">
+            <span class="chip chip--gold">Advanced</span>
+            <span class="text-mono text-mute" style="font-size:12px;">09</span>
+          </div>
+          <h3 class="course__title">Order Flow &amp; Footprint Reading</h3>
+          <p style="font-size:14px;">Tape, delta, absorption. Build a real-time read of intent behind price.</p>
+          <div class="course__meta">
+            <span>10 lessons</span><span>·</span><span>3h 25m</span>
+          </div>
+          <div class="row between"><span class="text-mute text-mono" style="font-size:12px;">Progress</span><span class="text-mono" style="font-size:12px;">12%</span></div>
+          <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+          <div class="course__foot">
+            <span class="text-mono text-mute" style="font-size:12px;">Lesson 2 of 10</span>
+            <a class="btn btn--primary btn--sm" href="#">Continue</a>
+          </div>
+        </article>
+
+        <article class="card course card--interactive reveal" data-tier="advanced" data-progress="0">
+          <div class="course__head">
+            <span class="chip chip--gold">Advanced</span>
+            <span class="text-mono text-mute" style="font-size:12px;">10</span>
+          </div>
+          <h3 class="course__title">Algorithmic Edge &amp; Backtesting</h3>
+          <p style="font-size:14px;">Codify your discretion. Build, validate and journal a systematic strategy.</p>
+          <div class="course__meta">
+            <span>11 lessons</span><span>·</span><span>3h 50m</span>
+          </div>
+          <div class="row between"><span class="text-mute text-mono" style="font-size:12px;">Progress</span><span class="text-mono text-mute" style="font-size:12px;">0%</span></div>
+          <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+          <div class="course__foot">
+            <span class="text-mono text-mute" style="font-size:12px;">Not started</span>
+            <a class="btn btn--sm" href="#">Start</a>
+          </div>
+        </article>
+
+        <article class="card course card--interactive reveal" data-tier="advanced" data-progress="0">
+          <div class="course__head">
+            <span class="chip chip--gold">Advanced</span>
+            <span class="text-mono text-mute" style="font-size:12px;">11</span>
+          </div>
+          <h3 class="course__title">Trading Psychology &amp; Performance</h3>
+          <p style="font-size:14px;">Operate at the edge of focus. Drawdowns, tilt control, and elite routines.</p>
+          <div class="course__meta">
+            <span>9 lessons</span><span>·</span><span>2h 30m</span>
+          </div>
+          <div class="row between"><span class="text-mute text-mono" style="font-size:12px;">Progress</span><span class="text-mono text-mute" style="font-size:12px;">Locked</span></div>
+          <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+          <div class="course__foot">
+            <span class="text-mono text-mute" style="font-size:12px;">Unlocks at 80% Tier 3</span>
+            <a class="btn btn--sm" href="#" aria-disabled="true">Locked</a>
+          </div>
+        </article>
+
+        <article class="card course card--interactive reveal" data-tier="advanced" data-progress="0">
+          <div class="course__head">
+            <span class="chip chip--gold">Advanced</span>
+            <span class="text-mono text-mute" style="font-size:12px;">12</span>
+          </div>
+          <h3 class="course__title">Funded Trader Playbook</h3>
+          <p style="font-size:14px;">Pass evaluations. Manage scaled capital. Operate inside firm risk frameworks.</p>
+          <div class="course__meta">
+            <span>10 lessons</span><span>·</span><span>2h 55m</span>
+          </div>
+          <div class="row between"><span class="text-mute text-mono" style="font-size:12px;">Progress</span><span class="text-mono text-mute" style="font-size:12px;">Locked</span></div>
+          <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+          <div class="course__foot">
+            <span class="text-mono text-mute" style="font-size:12px;">Capstone</span>
+            <a class="btn btn--sm" href="#" aria-disabled="true">Locked</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__row">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand__mark"></span>
+            <span class="brand__name"><b>FX</b> <span>Onyx</span></span>
+          </a>
+          <p style="margin-top:10px; max-width:360px;">A private academy for traders who refuse to be average.</p>
+        </div>
+        <div class="row gap-24" style="flex-wrap:wrap">
+          <a href="learn.html">Learn</a>
+          <a href="mentorship.html">Mentorship</a>
+          <a href="signals.html">Signals</a>
+          <a href="index.html#about">About</a>
+        </div>
+      </div>
+      <div class="footer__row mt-24">
+        <span class="footer__legal">© <span data-year></span> FX ONYX · Risk warning: trading involves risk of loss.</span>
+        <span class="footer__legal">v1.0 · built with care</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0C10" />
+  <meta name="description" content="FX Onyx Live Signals Dashboard — real-time trade alerts with entry, TP, SL and a transparent win-rate tracker." />
+  <title>Live Signals · FX Onyx</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230B0C10'/><circle cx='22' cy='10' r='6' fill='%2300E676'/></svg>" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <!-- ============== NAV ============== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="FX Onyx home">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name"><b>FX</b> <span>Onyx</span></span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a class="nav__link" href="index.html">Home</a>
+        <a class="nav__link" href="learn.html">Learn</a>
+        <a class="nav__link" href="mentorship.html">Mentorship</a>
+        <a class="nav__link" href="signals.html">Signals</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+          <svg data-icon-dark width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+          <svg data-icon-light class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+        <a class="btn btn--primary btn--sm" href="mentorship.html">Get access</a>
+        <button class="icon-btn nav__toggle" data-nav-toggle aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============== HEADER STRIP ============== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="row between" style="flex-wrap:wrap; gap:16px;">
+        <div class="reveal" style="max-width:620px;">
+          <span class="eyebrow"><span class="live-dot"></span>Live signals desk</span>
+          <h1 class="section-title mt-16">The desk, in real time.</h1>
+          <p class="section-sub">
+            Active trades streamed from our senior traders. Every alert ships with bias,
+            entry, stop and target — and a transparent post-trade record.
+          </p>
+        </div>
+        <div class="reveal" style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+          <span class="chip chip--em"><span class="live-dot"></span>Streaming</span>
+          <span class="chip">Last update <span class="text-mono" style="margin-left:4px">just now</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== KPIs ============== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="kpis">
+        <div class="kpi reveal">
+          <div class="kpi__lbl">Win rate · 12mo</div>
+          <div class="kpi__val"><span data-kpi="68.4" data-suffix="%" data-dec="1">0%</span></div>
+          <div class="kpi__delta up">▲ 1.2% vs prior period</div>
+        </div>
+        <div class="kpi reveal">
+          <div class="kpi__lbl">Avg R:R</div>
+          <div class="kpi__val"><span data-kpi="2.1" data-suffix="R" data-dec="1">0R</span></div>
+          <div class="kpi__delta up">▲ 0.3R</div>
+        </div>
+        <div class="kpi reveal">
+          <div class="kpi__lbl">Trades · this month</div>
+          <div class="kpi__val"><span data-kpi="42" data-dec="0">0</span></div>
+          <div class="kpi__delta up">▲ 9 vs last month</div>
+        </div>
+        <div class="kpi reveal">
+          <div class="kpi__lbl">Net pips · this month</div>
+          <div class="kpi__val"><span data-kpi="1284" data-dec="0">0</span></div>
+          <div class="kpi__delta up">▲ 312 pips</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== DASHBOARD ============== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="dash-grid">
+
+        <!-- Active signals -->
+        <div>
+          <div class="row between mt-8" style="margin-bottom:14px;">
+            <h2 style="font-size:18px; font-weight:600;">Active trades</h2>
+            <div class="row gap-8">
+              <span class="chip chip--em">5 open</span>
+              <span class="chip">Auto-refresh</span>
+            </div>
+          </div>
+
+          <div class="signal-list" data-signals>
+            <!-- Populated by app.js -->
+          </div>
+
+          <!-- Recent closed -->
+          <div class="row between mt-40" style="margin-bottom:14px;">
+            <h2 style="font-size:18px; font-weight:600;">Recent closed</h2>
+            <a class="btn btn--sm btn--ghost" href="#">View full history</a>
+          </div>
+
+          <div class="card reveal" style="padding:0; overflow:hidden;">
+            <div style="overflow-x:auto;">
+              <table style="width:100%; border-collapse:collapse; font-family:var(--font-mono); font-size:13px;">
+                <thead>
+                  <tr style="text-align:left; color:var(--text-mute); font-size:11px; letter-spacing:.14em; text-transform:uppercase;">
+                    <th style="padding:14px 18px; border-bottom:1px solid var(--border);">Pair</th>
+                    <th style="padding:14px 18px; border-bottom:1px solid var(--border);">Side</th>
+                    <th style="padding:14px 18px; border-bottom:1px solid var(--border);">Entry</th>
+                    <th style="padding:14px 18px; border-bottom:1px solid var(--border);">Exit</th>
+                    <th style="padding:14px 18px; border-bottom:1px solid var(--border);">R</th>
+                    <th style="padding:14px 18px; border-bottom:1px solid var(--border); text-align:right;">P/L</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td style="padding:14px 18px;">EUR/USD</td>
+                    <td style="padding:14px 18px;"><span class="chip chip--em" style="font-size:10px;">BUY</span></td>
+                    <td style="padding:14px 18px;">1.0780</td>
+                    <td style="padding:14px 18px;">1.0852</td>
+                    <td style="padding:14px 18px;">+2.4R</td>
+                    <td style="padding:14px 18px; text-align:right; color:var(--emerald);">+72 pips</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 18px;">USD/JPY</td>
+                    <td style="padding:14px 18px;"><span class="chip chip--cr" style="font-size:10px;">SELL</span></td>
+                    <td style="padding:14px 18px;">157.40</td>
+                    <td style="padding:14px 18px;">156.10</td>
+                    <td style="padding:14px 18px;">+1.8R</td>
+                    <td style="padding:14px 18px; text-align:right; color:var(--emerald);">+130 pips</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 18px;">GBP/USD</td>
+                    <td style="padding:14px 18px;"><span class="chip chip--em" style="font-size:10px;">BUY</span></td>
+                    <td style="padding:14px 18px;">1.2640</td>
+                    <td style="padding:14px 18px;">1.2615</td>
+                    <td style="padding:14px 18px;">−1.0R</td>
+                    <td style="padding:14px 18px; text-align:right; color:var(--crimson);">−25 pips</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 18px;">XAU/USD</td>
+                    <td style="padding:14px 18px;"><span class="chip chip--em" style="font-size:10px;">BUY</span></td>
+                    <td style="padding:14px 18px;">2342.0</td>
+                    <td style="padding:14px 18px;">2391.5</td>
+                    <td style="padding:14px 18px;">+3.1R</td>
+                    <td style="padding:14px 18px; text-align:right; color:var(--emerald);">+495 pips</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 18px;">AUD/USD</td>
+                    <td style="padding:14px 18px;"><span class="chip chip--cr" style="font-size:10px;">SELL</span></td>
+                    <td style="padding:14px 18px;">0.6680</td>
+                    <td style="padding:14px 18px;">0.6618</td>
+                    <td style="padding:14px 18px;">+2.1R</td>
+                    <td style="padding:14px 18px; text-align:right; color:var(--emerald);">+62 pips</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Side panel -->
+        <aside style="display:flex; flex-direction:column; gap:18px;">
+          <div class="card reveal">
+            <div class="row between">
+              <span class="text-mono text-mute" style="font-size:11px; letter-spacing:.14em; text-transform:uppercase;">Equity curve · 90d</span>
+              <span class="chip chip--em">+18.4%</span>
+            </div>
+            <svg class="mini-chart mt-16" data-chart="mini" role="img" aria-label="Equity curve"></svg>
+            <div class="row between mt-8">
+              <span class="text-mute text-mono" style="font-size:12px;">Max drawdown</span>
+              <span class="text-mono" style="font-size:12px; color:var(--crimson);">−3.6%</span>
+            </div>
+            <div class="row between mt-8">
+              <span class="text-mute text-mono" style="font-size:12px;">Sharpe (90d)</span>
+              <span class="text-mono" style="font-size:12px;">1.84</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="row between">
+              <span class="text-mono text-mute" style="font-size:11px; letter-spacing:.14em; text-transform:uppercase;">Setup distribution</span>
+              <span class="chip">Last 100</span>
+            </div>
+            <div class="mt-16" style="display:flex; flex-direction:column; gap:14px;">
+              <div>
+                <div class="row between"><span style="font-size:13px;">Liquidity sweep</span><span class="text-mono" style="font-size:12px;">38</span></div>
+                <div class="progress mt-8" data-progress="38"><div class="progress__bar" style="width:0%"></div></div>
+              </div>
+              <div>
+                <div class="row between"><span style="font-size:13px;">Supply / Demand</span><span class="text-mono" style="font-size:12px;">27</span></div>
+                <div class="progress mt-8" data-progress="27"><div class="progress__bar" style="width:0%"></div></div>
+              </div>
+              <div>
+                <div class="row between"><span style="font-size:13px;">Trend continuation</span><span class="text-mono" style="font-size:12px;">22</span></div>
+                <div class="progress mt-8" data-progress="22"><div class="progress__bar" style="width:0%"></div></div>
+              </div>
+              <div>
+                <div class="row between"><span style="font-size:13px;">News / event</span><span class="text-mono" style="font-size:12px;">13</span></div>
+                <div class="progress mt-8" data-progress="13"><div class="progress__bar" style="width:0%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal" style="background:
+              radial-gradient(400px 160px at 0% 0%, rgba(0,230,118,.12), transparent 60%),
+              var(--bg-elev);">
+            <span class="text-mono text-mute" style="font-size:11px; letter-spacing:.14em; text-transform:uppercase;">Mentor note</span>
+            <p class="mt-16" style="font-size:14px; color:var(--text);">
+              "EUR/USD held the prior day high as support — runners locked, no new entries above 1.0870
+              into London close."
+            </p>
+            <div class="row gap-12 mt-16">
+              <div style="width:36px; height:36px; border-radius:10px; background:linear-gradient(135deg,#1a1f2e,#0B0C10); border:1px solid var(--border-strong);"></div>
+              <div>
+                <div style="font-weight:600; font-size:14px;">Daniel Cheng</div>
+                <div class="text-mute text-mono" style="font-size:11px;">Head of trading · 14:32 UTC</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <span class="text-mono text-mute" style="font-size:11px; letter-spacing:.14em; text-transform:uppercase;">Upcoming events</span>
+            <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:12px; margin-top:14px;">
+              <li class="row between">
+                <span style="font-size:13px;">US CPI (YoY)</span>
+                <span class="text-mono" style="font-size:12px; color:var(--crimson);">High · 13:30</span>
+              </li>
+              <li class="row between">
+                <span style="font-size:13px;">ECB Rate Decision</span>
+                <span class="text-mono" style="font-size:12px; color:var(--crimson);">High · 12:45</span>
+              </li>
+              <li class="row between">
+                <span style="font-size:13px;">UK Retail Sales</span>
+                <span class="text-mono" style="font-size:12px; color:var(--gold);">Mid · 07:00</span>
+              </li>
+              <li class="row between">
+                <span style="font-size:13px;">Fed Speakers</span>
+                <span class="text-mono" style="font-size:12px;">Low · all day</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== TRANSPARENCY STRIP ============== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="card card--elevated reveal" style="display:grid; grid-template-columns: 1fr auto; gap:24px; align-items:center; padding:28px;">
+        <div>
+          <span class="eyebrow">Built on transparency</span>
+          <h2 style="font-size:24px; font-weight:600; margin-top:10px;">Every trade. Logged. Public.</h2>
+          <p style="font-size:14px; max-width:560px; margin-top:8px;">
+            We publish full trade history including losers. No selective screenshots, no curated highlights.
+          </p>
+        </div>
+        <div class="row gap-12" style="flex-wrap:wrap;">
+          <a class="btn btn--ghost" href="#">Download history (CSV)</a>
+          <a class="btn btn--primary" href="mentorship.html">Get access</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__row">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand__mark"></span>
+            <span class="brand__name"><b>FX</b> <span>Onyx</span></span>
+          </a>
+          <p style="margin-top:10px; max-width:360px;">A private academy for traders who refuse to be average.</p>
+        </div>
+        <div class="row gap-24" style="flex-wrap:wrap">
+          <a href="learn.html">Learn</a>
+          <a href="mentorship.html">Mentorship</a>
+          <a href="signals.html">Signals</a>
+          <a href="index.html#about">About</a>
+        </div>
+      </div>
+      <div class="footer__row mt-24">
+        <span class="footer__legal">© <span data-year></span> FX ONYX · Risk warning: trading involves risk of loss. Signals are educational, not financial advice.</span>
+        <span class="footer__legal">v1.0 · built with care</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
